@@ -1,10 +1,107 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>M website</title>
-  </head>
-  <body>
-    <h1>Welcome to my website</h1>
-    <p>My first website on GitHub.</p>
-  </body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Studio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fb;
+            color: #222;
+        }
+
+        header {
+            background: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            color: #3157d5;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #333;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 110px 20px;
+            background: #3157d5;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: white;
+            color: #3157d5;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+
+        .about {
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        footer {
+            text-align: center;
+            background: #17213c;
+            color: white;
+            padding: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Creative Studio</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome to Our Website</h1>
+    <p>We create amazing digital experiences.</p>
+    <a href="#contact" class="btn">Contact Us</a>
+</section>
+
+<section class="about" id="about">
+    <h2>About Us</h2>
+    <p>We help businesses grow online.</p>
+</section>
+
+<footer id="contact">
+    <p>Contact us: hello@example.com</p>
+    <p>© 2027 Creative Studio</p>
+</footer>
+
+</body>
 </html>
